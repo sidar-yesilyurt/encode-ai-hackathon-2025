@@ -1,0 +1,27 @@
+User 1 analysis:
+429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 11
+}
+]
+
+User 3 analysis:
+Okay, I understand. I will provide three plain text suggestions based on financial metrics, formatted as requested, and keeping them concise. I will assume the financial metrics are provided in the next turn. I will use my general financial knowledge to make relevant suggestions.
+
+User 4 analysis:
+Okay, based on a salary of £4342.0, debt of £5425.0, savings of £5432.0, a DTI of 124.94%, a Savings Rate of 125.1%, and a Net Worth of £7.0, here are three financial suggestions:
+
+1.  **Aggressively Reduce Debt:** Prioritize paying down high-interest debt to decrease the DTI. Consider the debt avalanche or snowball method.
+2.  **Maintain High Savings Rate:** Continue saving at the current rate. Increase savings contributions if possible to build a financial buffer.
+3.  **Grow Net Worth:** Explore investment options to increase net worth, starting with low-risk options.
+
+User 5 analysis:
+1. Aggressively reduce £3333435.0 debt with £532532.0 savings and high 81.47% savings rate.
+2. Address the extremely high 509.99% Debt-to-Income Ratio (DTI) immediately.
+3. Seek professional financial advice to improve the negative £-2800903.0 net worth.
+
