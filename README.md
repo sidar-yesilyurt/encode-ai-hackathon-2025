@@ -25,7 +25,7 @@ Want to try it out for yourself? Follow these quick steps to get up and running:
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/ikemal12/encode-ai-hack-2025.git
+git clone https://github.com/sidar-yesilyurt/encode-ai-hackathon-2025.git
 cd encode-ai-hack-2025
 ```
 
